@@ -25,9 +25,12 @@ I received my doctoral degree from UCAS in 2025, advised by [Prof. Li Su](https:
 
 
 # 🔥 News
+- 2026.12: A paper is accepted by IEEE TMM. Congrats to Yipeng Wei!
+- 2026.12: I will be serving as an Area Chair (AC) for ACM MM 2027.
 - 2026.10: I will be serving as an Area Chair (AC) for CVPR 2027.
 - 2026.10: I will be serving as a Senior Program Committee (SPC) for IJCAI 2027.
 - 2026.10: I will be serving as an Area Chair (AC) for NAACL 2027.
+- 2026.10: I will be serving as an Area Chair (AC) for COLING 2027.
 - 2026.10: I am recognized as a CVPR 2026 Outstanding Reviewer.
 - 2026.09: A paper is accepted by IEEE TPAMI!
 - 2026.09: A paper is accepted by Medical Image Analysis. Congrats to Guanqun Sun!
@@ -264,8 +267,8 @@ Chenggang Yan, **Yunbin Tu**, Xingzheng Wang, Yongbing Zhang, Xinhong Hao, Yongd
 - 2014 – 2018, B.S. in Automation, Hangzhou Dianzi University (HDU), China.
 
 # 👨‍🏫 Academic Services
-- Area Chair (AC) of CVPR 2027 / NAACL 2027 / EMNLP 2026 / ACM MM 2026 / ACL 2026 / ACL 2025 / EMNLP 2025 / ACM MM 2025
-- Senior Program Committee (SPC) of AAAI 2027 / IJCAI-ECAI 2026 / IJCAI 2027
+- Area Chair (AC) of CVPR 2027 / NAACL 2027 / COLING 2027 / ACL 2025-2026 / EMNLP 2025-2026 / ACM MM 2025-2027
+- Senior Program Committee (SPC) of AAAI 2027 / IJCAI 2026-2027
 - Journal Reviewer of  TPAMI / TIP / TMM / TCSVT / TNNLS / IJCV ...
 - Conference Reviewer of ICCV / ECCV / ICML / NeurIPS / ICLR ...
 
